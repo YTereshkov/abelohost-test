@@ -1,3 +1,6 @@
 .idea/
 vendor/
+node_modules/
 .env
+/var/
+/.phpunit.cache/
