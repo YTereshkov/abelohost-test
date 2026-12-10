@@ -1,0 +1,11 @@
+{
+  "name": "abelohost-test",
+  "private": true,
+  "scripts": {
+    "build:css": "sass --no-source-map --style=compressed scss/style.scss public/css/style.css",
+    "watch:css": "sass --watch --no-source-map scss/style.scss public/css/style.css"
+  },
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}

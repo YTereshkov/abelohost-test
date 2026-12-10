@@ -1,0 +1,17 @@
+{
+    "name": "yury/abelohost-test",
+    "description": "Учебный блог без PHP-фреймворка: PHP 8.3, MySQL, PDO и Smarty",
+    "license": "proprietary",
+    "type": "project",
+    "minimum-stability": "stable",
+    "require": {
+        "smarty/smarty": "^5.9",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
